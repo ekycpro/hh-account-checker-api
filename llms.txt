@@ -1,22 +1,6 @@
-# eKYC Pro HH Checker API
-> Official integration context generated from the checked API expansion manifest.
+# eKYC Pro HH Checker API — historical examples
 
-## Canonical resources
-- [hh](https://docs.ekycpro.com/hh-checker)
+Historical eKYC Pro HH Checker API examples. Removed from the public catalog on November 19, 2026. Do not use the old examples as current integration guidance.
 
-## Contract facts
-- API base URL: https://api.ekycpro.com
-- Authentication: `X-API-Key` request header
-- API key environment variable: `EKYCPRO_API_KEY`
-- Processing mode: sync_single
-- Current prices are not embedded; use the official pricing page.
-
-## Products
-- `hh`: HH Checker · input `phone` · fields: id, identifier, registered, billed, cost, cost_usd
-
-## Safety
-- Process only identifiers you are authorized to verify.
-- Do not expose API keys in browser code or commit secrets.
-- An undetermined result is not a confirmed negative.
-
-Last reviewed: 2026-08-18.
+- Current tools: https://ekycpro.com/tools
+- API reference: https://docs.ekycpro.com/

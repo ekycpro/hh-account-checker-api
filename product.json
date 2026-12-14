@@ -2,26 +2,17 @@
   "name": "HH Checker API",
   "brand": "eKYC Pro",
   "repository": "ekycpro/hh-account-checker-api",
-  "description": "Synchronous hh checks using one E.164 phone number.",
+  "description": "Historical eKYC Pro HH Checker API examples. Removed from the public catalog on November 19, 2026.",
   "official_site": "https://ekycpro.com",
-  "landing_page": "https://ekycpro.com/tools/hh",
-  "canonical_docs": "https://docs.ekycpro.com/hh-checker",
+  "landing_page": null,
+  "canonical_docs": null,
   "base_url": "https://api.ekycpro.com",
   "auth": {
     "type": "api_key",
     "header": "X-API-Key"
   },
   "mode": "sync",
-  "endpoints": {
-    "check": {
-      "method": "POST",
-      "path": "/v1/check"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "products": [
     {
       "type": "hh",
@@ -29,7 +20,7 @@
       "inputKind": "phone",
       "min_inputs": 1,
       "max_inputs": 1,
-      "docs_url": "https://docs.ekycpro.com/hh-checker",
+      "docs_url": null,
       "fields": [
         "id",
         "identifier",
@@ -37,11 +28,13 @@
         "billed",
         "cost",
         "cost_usd"
-      ]
+      ],
+      "status": "historical"
     }
   ],
   "pricing_url": "https://ekycpro.com/pricing",
   "maintainer": "eKYC Pro",
   "license": "MIT",
-  "last_reviewed": "2026-08-18"
+  "last_reviewed": "2026-12-14",
+  "status": "historical"
 }
